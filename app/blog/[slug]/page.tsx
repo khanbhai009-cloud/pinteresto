@@ -129,6 +129,19 @@ const GUIDE_EXTRAS: Record<string, GuideExtras> = {
     closingQuestion:
       "What goes up first at your home — the tree, the lights, or the wreath on the door? Save this guide to your Christmas board and tell us on Pinterest.",
   },
+  "new-year-home-reset-essentials": {
+    kitTitle: "Want the whole reset in one ready bundle?",
+    kitLine:
+      "The Complete Bundle gathers every Cozy Canvas kit in one place (the colors, textures and pieces that already work together), so you can reset the whole home at once, or recreate the look room by room without hunting piece by piece.",
+    kitHref: "https://cozycanvasstudio.gumroad.com/l/tunog",
+    kitLabel: "Get the Complete Bundle",
+    trustLine:
+      "A quick honest note: the photos in this guide are inspiration looks, and each pick below is a close match we chose for that look. If you shop through our links it never costs you anything extra — it simply helps keep The Cozy Canvas going.",
+    closingAction:
+      "Ready to begin? Browse the picks above, or get the whole reset in one go with the Complete Bundle.",
+    closingQuestion:
+      "Which room gets reset first at your home — the entryway, the pantry, or the closet? Save this guide to your New Year board and tell us on Pinterest.",
+  },
 };
 
 function KitCtaCard({ extras }: { extras: GuideExtras }) {

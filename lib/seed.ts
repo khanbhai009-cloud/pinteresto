@@ -1402,6 +1402,51 @@ export const products: Product[] = [
     "bestFor": "Plants stuck on the floor in the corner.",
     "whyWeLike": "It lifts pots to window height, where leaves catch the light and spill over the edge.",
     "keepInMind": "Check each tier's weight limit and pot diameter before ordering."
+  },
+  {
+    "id": "b0d5hk2khw",
+    "name": "Faux Olive Tree with Planter",
+    "description": "A tall faux olive tree brings the calm, collected greenery every reset photo has, without watering schedules or dropped leaves. The slim white planter keeps it light in a corner, an entryway or beside the bed, and the branches fill the vertical space that otherwise stays bare. Choose the height that clears your ceiling by a comfortable margin.",
+    "asin": "B0D5HK2KHW",
+    "amazonUrl": "https://www.amazon.com/s?k=faux+olive+tree+with+planter&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/61B8HvkGQ0L._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See this olive tree on Amazon",
+    "featured": true,
+    "active": true,
+    "bestFor": "Corners, entryways and bedside spots that feel bare and tall.",
+    "whyWeLike": "Real-looking olive branches with zero watering, and a slim planter that fits anywhere.",
+    "keepInMind": "Measure ceiling height first \u2014 5 ft needs more clearance than it looks."
+  },
+  {
+    "id": "b004q07e5e",
+    "name": "Natural Jute Area Rug",
+    "description": "A natural jute rug is the reset move you feel underfoot: it warms up bare floors, pulls the sofa and coffee table into one zone, and its woven texture hides daily dust far better than a flat rug. The 5x8 fits most living rooms and bedrooms without swallowing the floor. Pick the size that lets the sofa's front legs rest on it.",
+    "asin": "B004Q07E5E",
+    "amazonUrl": "https://www.amazon.com/s?k=jute+area+rug&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/91OL1QCeWFL._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See this jute rug on Amazon",
+    "featured": false,
+    "active": true,
+    "bestFor": "Living rooms and bedrooms where bare floors make the room feel unfinished.",
+    "whyWeLike": "Hand-knotted jute texture that warms the floor and hides dust between vacuums.",
+    "keepInMind": "Jute sheds a little at first \u2014 a rug pad underneath keeps it from sliding."
+  },
+  {
+    "id": "b0cgqsy3w5",
+    "name": "5-Tier Wooden Shelving Unit",
+    "description": "Open shelving turns the 'where does this go' pile into a display: baskets on the lower shelves, books and plants up top, everything visible so the reset actually sticks. Five tiers hold a surprising amount without a bulky bookcase eating the floor. Measure your wall first, and leave one shelf deliberately empty.",
+    "asin": "B0CGQSY3W5",
+    "amazonUrl": "https://www.amazon.com/s?k=5+tier+wooden+shelving+unit&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/61Rzke6uqBL._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See this shelving unit on Amazon",
+    "featured": false,
+    "active": true,
+    "bestFor": "Entryways, pantries and living rooms where clutter has nowhere to live.",
+    "whyWeLike": "Five open tiers that hold baskets, books and plants without a bulky bookcase.",
+    "keepInMind": "Anchor it to the wall if kids or pets can reach it \u2014 tall open shelves tip."
   }
 ];
 
@@ -1810,5 +1855,65 @@ export const posts: Post[] = [
     "createdAt": 1761868800000,
     "updatedAt": 1761868800000,
     "howToChoose": "Work in the order the room comes together: tree first (measure ceiling height and floor space before choosing), then lights, then ornaments, then the soft layers people actually touch. Pick one colour story (classic red-and-cream, frosty silver, blush-and-gold) and let the wreath, garland and stockings all speak it, so separately bought pieces feel collected over years. Buy with storage in mind too: shatterproof, foldable pieces survive December after December. And keep one corner deliberately simple, with just a candle and a strand of lights, for the quiet evenings."
+  },
+  {
+    "id": "post-new-year",
+    "title": "Top 10 New Year Home Reset Essentials",
+    "slug": "new-year-home-reset-essentials",
+    "hook": "A calmer home for the new year \u2014 the storage, soft layers and small resets behind our most-saved New Year pins.",
+    "collectionId": "col-seasonal",
+    "status": "published",
+    "publishAt": null,
+    "tint": "sage",
+    "heroImages": [
+      "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/liv3.webp",
+      "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/bed3.webp",
+      "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/liv5.webp",
+      "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/bed15.webp",
+      "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/liv9.webp"
+    ],
+    "intro": "January is when the house gets honest: the entryway pile, the pantry shelves, the closet that never quite closes. Our most-saved New Year pins all show the same fix \u2014 not a renovation, just a reset: a basket for every pile, a shelf for every stray thing, and soft layers that make the tidy version feel like home. The ten finds below follow the order our pins do, entryway to bedroom, so you can start wherever the mess is loudest.",
+    "closingNote": "Start with the baskets \u2014 one for the entryway, one for the pantry, one for the bedroom \u2014 and the rest of the reset gets easier with every pile that disappears. Save this guide to your New Year board so it is ready when the decorations come down.",
+    "trackingId": "finisher090-20",
+    "blocks": [
+      {
+        "productId": "b0fgxnz4tp"
+      },
+      {
+        "productId": "b0d5hk2khw"
+      },
+      {
+        "productId": "b004q07e5e"
+      },
+      {
+        "productId": "b0cgqsy3w5"
+      },
+      {
+        "productId": "b0dw3lt68w"
+      },
+      {
+        "productId": "b0fsqp1f4f"
+      },
+      {
+        "productId": "b0czdjrj6x"
+      },
+      {
+        "productId": "b013i50z30"
+      },
+      {
+        "productId": "b0df87s24q"
+      },
+      {
+        "productId": "b0b8d2k76v"
+      }
+    ],
+    "seo": {
+      "title": "Top 10 New Year Home Reset Essentials \u2014 Shop the Look | The Cozy Canvas",
+      "description": "A calmer home for the new year \u2014 the storage, soft layers and small resets behind our most-saved New Year pins.",
+      "ogImage": "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/liv3.webp"
+    },
+    "createdAt": 1794441600000,
+    "updatedAt": 1794441600000,
+    "howToChoose": "Reset in the order the mess appears: entryway first (baskets and a bench for shoes and bags), then the pantry (shelves and baskets so everything is visible), then the closet and bedroom (bedding and throws last, because they are the reward). Buy storage before decoration \u2014 a tidy room needs homes for things before it needs pretty things. Measure twice for the big pieces (rug, shelving, bench) and keep one shelf deliberately empty, so the system has room to breathe."
   }
 ];
