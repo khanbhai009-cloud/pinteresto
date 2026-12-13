@@ -142,6 +142,19 @@ const GUIDE_EXTRAS: Record<string, GuideExtras> = {
     closingQuestion:
       "Which room gets reset first at your home — the entryway, the pantry, or the closet? Save this guide to your New Year board and tell us on Pinterest.",
   },
+  "top-10-valentine-gifts": {
+    kitTitle: "Gifting the whole cozy look?",
+    kitLine:
+      "The Complete Bundle gathers every Cozy Canvas kit in one place (the colors, textures and pieces that already work together), so you can hand someone a whole beautiful room as a gift, or recreate the look at home without hunting piece by piece.",
+    kitHref: "https://cozycanvasstudio.gumroad.com/l/tunog",
+    kitLabel: "Get the Complete Bundle",
+    trustLine:
+      "A quick honest note: the photos in this guide are inspiration looks, and each pick below is a close match we chose for that look. If you shop through our links it never costs you anything extra — it simply helps keep The Cozy Canvas going.",
+    closingAction:
+      "Ready to begin? Browse the picks above, or gift the whole look in one go with the Complete Bundle.",
+    closingQuestion:
+      "What would you set up first — the roses, the candlelight, or the heart-shaped table? Save this guide to your Valentine board and tell us on Pinterest.",
+  },
 };
 
 function KitCtaCard({ extras }: { extras: GuideExtras }) {

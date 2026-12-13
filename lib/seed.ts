@@ -744,6 +744,36 @@ export const products: Product[] = [
     "keepInMind": "Bulbs often are not included \u2014 check the fitting and choose a warm bulb."
   },
   {
+    "id": "b09zv2tx28",
+    "name": "Foldable Clothes Storage Bins with Lids",
+    "description": "The closet reset starts here: six foldable bins with lids, a clear window and reinforced handles that swallow off-season clothes, spare blankets and bedding in one tidy stack. They fold flat when empty, so the system never becomes clutter itself. Pick the shelf they will live on first.",
+    "asin": "B09ZV2TX28",
+    "amazonUrl": "https://www.amazon.com/s?k=foldable+clothes+storage+bins+with+lids&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/81ATH1p6zWL._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See these storage bins on Amazon",
+    "featured": false,
+    "active": true,
+    "bestFor": "Closets and under-bed spots where off-season clothes and spare bedding pile up.",
+    "whyWeLike": "Six lidded bins with a clear window and strong handles \u2014 the whole spare-blanket pile disappears in one stack.",
+    "keepInMind": "These are soft-sided fabric bins, not hard plastic totes \u2014 great for clothes and bedding, not for heavy garage gear."
+  },
+  {
+    "id": "b08br9hbz3",
+    "name": "Glass Food Storage Containers",
+    "description": "A tidy pantry you can actually see: nine clear glass containers with airtight lids that turn loose pasta, rice and snacks into neat, stackable rows. Glass keeps flavours honest and never stains or holds smells, and the lids seal tight enough for the top shelf. Measure your shelf height before choosing the set.",
+    "asin": "B08BR9HBZ3",
+    "amazonUrl": "https://www.amazon.com/s?k=glass+food+storage+containers&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/71H+hPWNagL._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See these glass containers on Amazon",
+    "featured": false,
+    "active": true,
+    "bestFor": "Pantries and kitchen shelves that need visible, stackable order.",
+    "whyWeLike": "Clear glass with airtight lids \u2014 everything visible, stackable, and never stained or smelly.",
+    "keepInMind": "Glass is heavier than plastic, and the 9-piece set mixes sizes \u2014 check the sizes fit your shelves."
+  },
+  {
     "id": "b082413mwq",
     "name": "Chubby Seal Plush Pillow",
     "description": "Every styled bed needs one soft, silly finishing touch. A chubby plush propped against the pillows makes the whole bed look huggable and photo-ready. Pick the size and character that match your room's colours.",
@@ -1447,6 +1477,96 @@ export const products: Product[] = [
     "bestFor": "Entryways, pantries and living rooms where clutter has nowhere to live.",
     "whyWeLike": "Five open tiers that hold baskets, books and plants without a bulky bookcase.",
     "keepInMind": "Anchor it to the wall if kids or pets can reach it \u2014 tall open shelves tip."
+  },
+  {
+    "id": "b08gfgt2hq",
+    "name": "Light Pink Silk Roses, 10 Long Stems",
+    "description": "Every romantic room in our Valentine pins starts with roses, and a bundle of long-stem silk roses gives you that look without the one-week wilt. Bend the stems into a vase, a gift basket or a table centrepiece, and they stay blush-perfect from the first pin to the party. Pick a soft pink for a dreamy room, or mix in deeper reds for contrast.",
+    "asin": "B08GFGT2HQ",
+    "amazonUrl": "https://www.amazon.com/s?k=artificial+roses+bouquet+pink&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/71kq1Xcau4L._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See these silk roses on Amazon",
+    "featured": false,
+    "active": true,
+    "bestFor": "Vases, gift baskets and table centrepieces that need roses which never wilt.",
+    "whyWeLike": "Ten long stems you can bend and arrange anywhere \u2014 the rose look from the pins, minus the wilting.",
+    "keepInMind": "Silk roses look best fluffed and steamed after unboxing; check the stem length against your vase."
+  },
+  {
+    "id": "b08bdb8fl5",
+    "name": "Pink Heart Throw Pillow",
+    "description": "The heart pillow is the piece that turns a plain bed or sofa into a Valentine scene in one move. This soft pink heart is small enough to layer in front of your regular cushions, and it works just as well tucked into a gift basket. Layer it with cream and blush pillows for the soft look our pins keep showing.",
+    "asin": "B08BDB8FL5",
+    "amazonUrl": "https://www.amazon.com/s?k=heart+shaped+throw+pillow+pink&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/71OVXYOsSAS._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See this heart pillow on Amazon",
+    "featured": false,
+    "active": true,
+    "bestFor": "Layering in front of bed and sofa cushions, or tucking into a gift basket.",
+    "whyWeLike": "One small heart shape instantly makes the whole cushion pile read Valentine.",
+    "keepInMind": "It is a small accent pillow (about 10.5 inches) \u2014 layer it with bigger cushions rather than using it alone."
+  },
+  {
+    "id": "b08slw3z1j",
+    "name": "Pink Hobnail Goblets, Set of 6",
+    "description": "Pink goblets are the detail that makes a Valentine table look styled instead of set. The vintage hobnail texture catches candlelight beautifully, and six glasses cover a Galentine brunch or a dinner for two with spares. They suit water, juice and mocktails just as well as wine.",
+    "asin": "B08SLW3Z1J",
+    "amazonUrl": "https://www.amazon.com/s?k=pink+glass+goblets+set&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/910lGzhDFWL._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See these pink goblets on Amazon",
+    "featured": false,
+    "active": true,
+    "bestFor": "Valentine dinners and Galentine brunches that need the pink-glass moment.",
+    "whyWeLike": "Vintage hobnail texture plus soft pink glass \u2014 candlelight does the rest.",
+    "keepInMind": "Coloured glass prefers hand washing to keep the pink finish bright."
+  },
+  {
+    "id": "b083b68m4p",
+    "name": "Red Heart Garland Streamer, 52 Ft",
+    "description": "A heart garland is the fastest way to make a mantel, doorway or photo wall feel like Valentine's Day. This long metallic streamer drapes across a fireplace, swags over a bed, or hangs in vertical strands behind a dessert table. One pack goes a long way, so measure your wall and cut to fit.",
+    "asin": "B083B68M4P",
+    "amazonUrl": "https://www.amazon.com/s?k=valentines+heart+garland+banner&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/71gzE-1y8VL._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See this heart garland on Amazon",
+    "featured": false,
+    "active": true,
+    "bestFor": "Mantels, doorways and dessert-table backdrops that need instant Valentine colour.",
+    "whyWeLike": "52 feet of metallic hearts covers a mantel and a photo wall from one pack.",
+    "keepInMind": "Metallic streamers tangle easily \u2014 unroll slowly and hang before guests arrive."
+  },
+  {
+    "id": "b0b2p4p2r4",
+    "name": "Pink Cheesecloth Table Runner",
+    "description": "A soft pink runner is the base layer under almost every romantic tablescape we save. The gauzy cheesecloth drapes with that wrinkled, effortless texture, pooling a little at the ends, and it makes white plates and gold cutlery look intentional. It works for a dinner for two or a full Galentine table.",
+    "asin": "B0B2P4P2R4",
+    "amazonUrl": "https://www.amazon.com/s?k=pink+table+runner&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/61rnDkuAHzL._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See this table runner on Amazon",
+    "featured": false,
+    "active": true,
+    "bestFor": "Romantic dinners and brunch tables that need a soft pink base layer.",
+    "whyWeLike": "Gauzy, draped texture makes plain white plates look styled on purpose.",
+    "keepInMind": "Cheesecloth is sheer and wrinkle-prone by design \u2014 that relaxed drape is the look."
+  },
+  {
+    "id": "b08dnhsqdy",
+    "name": "Heart-Shaped Porcelain Bowls, Set of 2",
+    "description": "Heart-shaped dishes are the sweetest place setting detail there is: desserts, pasta or a little salad, served in a white porcelain heart. A pair is made for a Valentine dinner for two, and they photograph beautifully against a pink runner. They also make a thoughtful small gift on their own.",
+    "asin": "B08DNHSQDY",
+    "amazonUrl": "https://www.amazon.com/s?k=heart+shaped+dinner+plates&tag=finisher090-20",
+    "imageMode": "amazon",
+    "image": "https://m.media-amazon.com/images/I/61ZHy3wnxnL._AC_UL960_FMwebp_QL65_.jpg",
+    "ctaLabel": "See these heart bowls on Amazon",
+    "featured": false,
+    "active": true,
+    "bestFor": "A Valentine dinner for two, or a small gift that still feels special.",
+    "whyWeLike": "White porcelain hearts pop against pink linen and gold cutlery.",
+    "keepInMind": "This is a set of two deep bowls \u2014 lovely for desserts and pasta, not a full dinner service."
   }
 ];
 
@@ -1901,10 +2021,10 @@ export const posts: Post[] = [
         "productId": "b013i50z30"
       },
       {
-        "productId": "b0df87s24q"
+        "productId": "b09zv2tx28"
       },
       {
-        "productId": "b0b8d2k76v"
+        "productId": "b08br9hbz3"
       }
     ],
     "seo": {
@@ -1913,7 +2033,67 @@ export const posts: Post[] = [
       "ogImage": "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/liv3.webp"
     },
     "createdAt": 1794441600000,
-    "updatedAt": 1794441600000,
+    "updatedAt": 1796190267577,
     "howToChoose": "Reset in the order the mess appears: entryway first (baskets and a bench for shoes and bags), then the pantry (shelves and baskets so everything is visible), then the closet and bedroom (bedding and throws last, because they are the reward). Buy storage before decoration \u2014 a tidy room needs homes for things before it needs pretty things. Measure twice for the big pieces (rug, shelving, bench) and keep one shelf deliberately empty, so the system has room to breathe."
+  },
+  {
+    "id": "post-valentine",
+    "title": "Top 10 Valentine Gifts & Decor Finds",
+    "slug": "top-10-valentine-gifts",
+    "hook": "Blush roses, candlelight and heart-shaped everything \u2014 the pieces behind our most-saved Valentine pins, to gift or to keep.",
+    "collectionId": "col-seasonal",
+    "status": "published",
+    "publishAt": null,
+    "tint": "blush",
+    "heroImages": [
+      "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/bed1.webp",
+      "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/bed11.webp",
+      "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/liv15.webp",
+      "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/bed17.webp",
+      "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/liv3.webp"
+    ],
+    "intro": "The Valentine rooms everyone saves are not built from one big purchase \u2014 they are layers: roses first, then candlelight, then the soft heart-shaped pieces people can actually touch. The ten finds below follow that same order, counted from the scenes in our own Valentine pins, so you can gift them, build a Galentine table, or quietly make your own room the romantic one.",
+    "closingNote": "Start with the roses and one strand of fairy lights, and the rest can arrive a little at a time. Save this guide to your Valentine board so it is ready when February comes around.",
+    "trackingId": "finisher090-20",
+    "blocks": [
+      {
+        "productId": "b08gfgt2hq"
+      },
+      {
+        "productId": "b0g5yhlmz4"
+      },
+      {
+        "productId": "b08bdb8fl5"
+      },
+      {
+        "productId": "b08slw3z1j"
+      },
+      {
+        "productId": "b0dczmz1lf"
+      },
+      {
+        "productId": "b083b68m4p"
+      },
+      {
+        "productId": "b0b2p4p2r4"
+      },
+      {
+        "productId": "b08dnhsqdy"
+      },
+      {
+        "productId": "b09tt9qyjk"
+      },
+      {
+        "productId": "b00jr5n0jm"
+      }
+    ],
+    "seo": {
+      "title": "Top 10 Valentine Gifts & Decor Finds \u2014 Shop the Look | The Cozy Canvas",
+      "description": "Blush roses, candlelight and heart-shaped everything \u2014 the pieces behind our most-saved Valentine pins, to gift or to keep.",
+      "ogImage": "https://brroybwnppxbouxqqofz.supabase.co/storage/v1/object/public/The%20cozy%20Canvas/bed1.webp"
+    },
+    "createdAt": 1797120000000,
+    "updatedAt": 1797120000000,
+    "howToChoose": "Build in the order the room comes together: flowers and light first (roses, candles, fairy lights), then the soft layer (heart pillow, throw), then the table (runner, goblets, heart bowls) and one garland to tie the wall or mantel in. Keep one colour story \u2014 blush and cream, or deep red and gold \u2014 so separately bought pieces feel collected. Gifting? The roses, heart pillow and heart bowls travel best; the garland and runner are for setting the scene at home."
   }
 ];
